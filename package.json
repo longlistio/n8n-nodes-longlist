@@ -1,6 +1,6 @@
 {
 	"name": "@longlistio/n8n-nodes-longlist",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n node for Longlist, the CRM and ATS for recruitment agencies",
 	"license": "MIT",
 	"homepage": "https://longlist.io/integrations/n8n",

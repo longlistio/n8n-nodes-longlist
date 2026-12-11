@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- A clearer README, which no longer says the node is verified before n8n has verified it.
+
 ## 0.1.1
 
 - Published from GitHub Actions with npm trusted publishing.
